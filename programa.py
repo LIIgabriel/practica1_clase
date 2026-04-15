@@ -5,3 +5,11 @@ class Icono:
         self.__a3 = a3
         self.__a4 = a4
         self.__a5 = a5
+
+    def get_a1(self):
+        return self.__a1
+    
+    def set_a1(self,valor):
+        self.__a1 = valor
+
+        
